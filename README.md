@@ -30,7 +30,7 @@
 
 ## ✦ About Me
 
-I hold a Bachelor's degree in **Information and Communication Technology** from USTH (Hanoi) and I'm now pursuing an **MSc in Data Engineering &amp; Artificial Intelligence at ESILV, France**. I have professional experience as a **Full-stack Developer** and **Backend Intern**, and I'm now deepening my skills in **Data Engineering, data pipelines and Machine Learning**.
+I hold a Bachelor's degree in **Information and Communication Technology** from USTH (Hanoi) and I'm now pursuing an **MSc in Data Engineering &amp; Artificial Intelligence at ESILV, France**. I have professional experience as a **Full-stack Developer**, and I'm now deepening my skills in **Data Engineering, data pipelines and Machine Learning**.
 
 - 🛠️ Built REST APIs with **FastAPI** and **Django REST Framework**, and front ends with **React** and **Redux Toolkit**.
 - 🐳 Containerized services with **Docker** for consistent development and deployment.
