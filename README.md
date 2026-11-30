@@ -1,144 +1,45 @@
+<!-- ====================================================== --> <!-- GITHUB PROFILE README --> <!-- Deep Space theme - Data & AI --> <!-- ====================================================== --> <h1 align="center">Hi 👋, I'm Dinh Chi Nguyen</h1> <h3 align="center"> MSc Data Engineering & AI student at ESILV · Backend / Full-stack Developer </h3> <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=MSc+Data+Engineering+%26+AI+%40+ESILV;Backend+%26+Full-stack+Developer;Building+APIs+and+data+pipelines;Open+to+internship+%2F+alternance+from+April+2027" alt="Typing SVG" /> </p> <p align="center"> <a href="https://www.linkedin.com/in/dinh-chi-nguyen-1a6300342/"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/> </a> <a href="mailto:nguyendinhchi064@gmail.com"> <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/> </a> <img src="https://img.shields.io/badge/Open_to-Internship_%2F_Alternance_·_Apr_2027-1A1B27?style=for-the-badge&labelColor=36BCF7" alt="Open to internship / alternance from April 2027"/> </p>
+👨‍🚀 About Me
+🎓 MSc student in Data Engineering & Artificial Intelligence at ESILV, Paris.
+💻 Bachelor of Information and Communication Technology from USTH, Hanoi.
+🛠️ Professional experience as a Full-stack Developer and Backend Intern, building REST APIs with FastAPI and Django REST Framework and front ends with React.
+📊 Now focusing on Data Engineering, data pipelines and Machine Learning.
+🎯 Looking for a Data Engineering / AI internship or alternance from April 2027.
+🛰️ Experience
+Role	Company	Period
+Full-stack Developer	BlueOC, Hanoi	Oct 2025 – Mar 2026
+Backend Intern	SETA International, Hanoi	May 2025 – Oct 2025
+Backend Intern	MCI Technology Solutions, Hanoi	Nov 2024 – Apr 2025
+🛠️ Tech Stack
 
-<!-- ====================================================== -->
-<!--                 GITHUB PROFILE README                  -->
-<!--             Modern Dark - Data & AI                    -->
-<!-- ====================================================== -->
+Languages
 
-<!-- HEADER -->
-<h1 align="center">Hi 👋, I'm Dinh Chi Nguyen</h1>
+<p align="left"> <img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=dark" alt="Languages"/> </p>
 
-<h3 align="center">
-  Master's Student at ESILV | Aspiring Data Engineer & AI Enthusiast
-</h3>
+Backend & Front end
 
-<!-- TYPING ANIMATION -->
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Master's+Student+at+ESILV;Aspiring+Data+Engineer;Exploring+Data+Engineering+%26+AI;Full-stack+Developer+with+a+Data+Mindset"
-    alt="Typing SVG"
-  />
-</p>
+<p align="left"> <img src="https://skillicons.dev/icons?i=fastapi,django,react,redux,nodejs&theme=dark" alt="Backend and front end"/> </p>
 
-<!-- SOCIAL LINKS -->
-<p align="center">
-  <a href="https://www.linkedin.com/in/dinh-chi-nguyen-1a6300342/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:nguyendinhchi064@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://github.com/nguyendinhchi064">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
+Data & Machine Learning
 
----
+<p align="left"> <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,pytorch,sklearn&theme=dark" alt="Data and Machine Learning"/> </p>
 
-## 👨‍💻 About Me
+DevOps & Tools
 
-- 🎓 Master's student at **ESILV, France**.
-- 💻 Background in Information and Communication Technology.
-- 🚀 Experienced in Full-stack Development through professional experiences.
-- 📊 Currently focusing on **Data Engineering, Data Management and AI**.
-- 🐍 Working with Python, SQL, APIs and data processing.
-- 🐳 Exploring Docker, databases and backend architectures.
-- 🌱 Always learning and building projects to improve my skills.
-- 🎯 Interested in Data Engineering / AI Internship opportunities.
-
----
-
-## 🛠️ Tech Stack & Tools
-
-### Programming Languages
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,js,html,css" alt="Programming Languages"/>
-</p>
-
-### Backend & Frameworks
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=django,fastapi,react,nodejs" alt="Backend and Frameworks"/>
-</p>
-
-### Databases & Data Engineering
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql" alt="Databases"/>
-</p>
-
-### DevOps & Development Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,idea" alt="Development Tools"/>
-</p>
-
----
-
-## 📚 Currently Learning
-
-- **Data Engineering:** ETL / ELT, Data Pipelines, Data Warehousing.
-- **Databases:** SQL, PostgreSQL, MongoDB and PostGIS.
-- **Backend Development:** FastAPI, Django REST Framework.
-- **Big Data:** Exploring Apache Spark and distributed data processing.
-- **AI & Machine Learning:** Data preparation, model development and evaluation.
-- **DevOps:** Docker, containerization and deployment.
-
----
-
-## 🚀 Featured Projects
-
-Here are some projects that showcase my technical interests and development journey.
-
-| Project | Description | Technologies |
-|---|---|---|
-| Data Engineering Project | End-to-end data processing pipeline | Python, SQL, Docker |
-| UrbanSound8K Classification | Audio classification using deep learning | Python, CNN, PyTorch |
-| Constraint Satisfaction Solver | Pacman problem using CSP algorithms | Python, Backtracking, AC-3 |
-| Web Application | Full-stack application development | React, Django / FastAPI |
-
-<!-- Replace the project descriptions and links with your actual repositories. -->
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
-    height="165"
-    alt="GitHub Statistics"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"
-    height="165"
-    alt="Top Languages"
-  />
-</p>
-
----
-
-## 🐍 Contribution Activity
-
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake-dark.svg"
-    alt="GitHub Contribution Snake Animation"
-  />
-</p>
-
----
-
-## 🤝 Let's Connect!
-
-I'm always interested in connecting with developers, data engineers and AI enthusiasts.
-
-Feel free to reach out if you want to discuss technology, collaborate on projects or share learning experiences.
-
-<p align="center">
-  <b>Let's build something meaningful together! 🚀</b>
-</p>
-
-<p align="center">
-  <i>Thanks for visiting my profile!</i>
-</p>
+<p align="left"> <img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,idea&theme=dark" alt="DevOps and tools"/> </p>
+🚀 Featured Projects
+Project	Description	Technologies
+Hanoi Cuisine	Map of Hanoi food places with live weather, via OpenWeatherMap and Nominatim	FastAPI, PostgreSQL, Redis, Docker
+Job Application Assistant	Scrapes job listings from LinkedIn and Indeed and ranks them by profile compatibility	FastAPI, Selenium, PostgreSQL, Docker
+UrbanSound8K Classification	Audio classification with deep learning	Python, CNN, PyTorch
+Constraint Satisfaction Solver	Pacman problem solved with CSP algorithms	Python, Backtracking, AC-3
+🔭 Currently Exploring
+Data Engineering: ETL / ELT, data pipelines, data warehousing
+Big Data: Apache Spark and distributed data processing
+Databases: PostgreSQL, PostGIS, MongoDB
+AI & Machine Learning: data preparation, model development and evaluation
+📊 GitHub Stats
+<p align="center"> <img src="./profile/stats.svg" height="165" alt="GitHub stats"/> <img src="./profile/top-langs.svg" height="165" alt="Top languages"/> </p>
+👾 Contribution Space Shooter
+<p align="center"> <img src="./space-shooter.gif" alt="Spaceship shooting down my GitHub contribution graph"/> </p>
+<p align="center"> <i>Thanks for visiting! Feel free to reach out on LinkedIn 🚀</i> </p>
