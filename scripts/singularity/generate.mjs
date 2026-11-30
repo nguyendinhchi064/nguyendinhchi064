@@ -33,6 +33,32 @@ const CONFIG = {
 
 const OUT = 'assets';
 
+// The template only labels a language when its slice of the bar is wider than 74px, so with one
+// dominant language (e.g. Jupyter Notebook ~75%) the rest go unnamed. Replace those labels with a
+// legend under the bar that names every slice: 3 columns x 2 rows, same shades as the bar.
+function addLanguageLegend(svg, languages, theme) {
+  const c = THEMES[theme];
+  let langs = languages.slice(0, 5);
+  const rest = 1 - langs.reduce((s, l) => s + l.share, 0);
+  if (rest > 0.01) langs = [...langs, { name: 'Other', share: rest }];
+  const shades = [1, 0.72, 0.52, 0.38, 0.26, 0.16];
+  const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const items = langs
+    .map((l, i) => {
+      const x = 470 + (i % 3) * 224;
+      const y = 386 + Math.floor(i / 3) * 20;
+      const pct = l.share < 0.01 ? '<1' : Math.round(l.share * 100);
+      return (
+        `<rect x="${x}" y="${y - 8}" width="8" height="8" fill="${c.hud}" fill-opacity="${shades[i]}"/>` +
+        `<text x="${x + 14}" y="${y}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1" fill="${c.muted}">${esc(l.name.toUpperCase())} ${pct}%</text>`
+      );
+    })
+    .join('');
+  const cleaned = svg.replace(/<text x="[\d.]+" y="390"[^>]*>[^<]*<\/text>/g, '');
+  const i = cleaned.lastIndexOf('</svg>');
+  return cleaned.slice(0, i) + `<g class="seg" style="animation-delay:1.9s">${items}</g>\n` + cleaned.slice(i);
+}
+
 const QUERY = `query($login: String!) {
   user(login: $login) {
     login
@@ -112,8 +138,9 @@ function sampleProfile(login) {
     totalStars: 9,
     repos: [],
     languages: [
-      { name: 'Jupyter Notebook', share: 0.8 }, { name: 'Python', share: 0.07 },
-      { name: 'CSS', share: 0.06 }, { name: 'Java', share: 0.04 }, { name: 'HTML', share: 0.02 },
+      { name: 'Jupyter Notebook', share: 0.75 }, { name: 'Python', share: 0.09 },
+      { name: 'CSS', share: 0.07 }, { name: 'Java', share: 0.045 }, { name: 'HTML', share: 0.02 },
+      { name: 'JavaScript', share: 0.015 }, { name: 'Shell', share: 0.01 },
     ],
     contributions: { total: days.reduce((s, d) => s + d.count, 0), days },
   };
@@ -134,7 +161,10 @@ const opts = { missionName: CONFIG.missionName, signoff: CONFIG.signoff };
 await mkdir(OUT, { recursive: true });
 for (const theme of ['dark', 'light']) {
   await writeFile(`${OUT}/singularity-hero-${theme}.svg`, heroSvg(profile, theme, opts));
-  await writeFile(`${OUT}/singularity-telemetry-${theme}.svg`, telemetrySvg(profile, theme, opts));
+  await writeFile(
+    `${OUT}/singularity-telemetry-${theme}.svg`,
+    addLanguageLegend(telemetrySvg(profile, theme, opts), profile.languages, theme)
+  );
   await writeFile(`${OUT}/singularity-end-${theme}.svg`, transmissionEndSvg(profile, theme, opts));
 }
 console.log(
