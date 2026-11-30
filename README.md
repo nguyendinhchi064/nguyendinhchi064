@@ -7,12 +7,6 @@
   <img src="assets/galaxy-banner.svg" alt="Dinh Chi Nguyen — Data Engineering, AI and Full-stack Development" width="100%" />
 </p>
 
-<h1 align="center">Hi, I'm Dinh Chi Nguyen 👋</h1>
-
-<p align="center">
-  <strong>MSc Data Engineering &amp; AI student at ESILV · Backend / Full-stack Developer</strong>
-</p>
-
 <p align="center">
   <img
     src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3500&pause=1300&color=72DDF7&center=true&vCenter=true&width=680&lines=Exploring+the+universe+of+Data+%26+AI;Building+APIs+and+data+pipelines;Full-stack+developer+with+a+data+mindset;Open+to+internship+%2F+alternance+from+April+2027"
