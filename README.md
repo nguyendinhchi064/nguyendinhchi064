@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/singularity-hero.svg" alt="Dinh Chi Nguyen: Data Engineering &amp; AI, Backend Developer. MSc student at ESILV, Paris. Animated black hole banner." width="100%">
+  <img src="./assets/singularity-hero.svg" alt="Dinh Chi Nguyen: Data Engineering &amp; AI, Backend Developer. Master student at ESILV, Paris. Animated black hole banner." width="100%">
 </p>
 
 <p align="center">
@@ -19,9 +19,9 @@ alt="Typing animation"
  
 <img src="https://img.shields.io/badge/Open_to-Internship_%2F_Alternance_·_Apr_2027-182B49?style=flat-square&labelColor=0B1020&color=182B49" alt="Open to internship / alternance from April 2027" />
 </p>
-✦ About Me
+✦ *About Me*
 
-I hold a Bachelor's degree in Information and Communication Technology from USTH (Hanoi) and I'm now pursuing an MSc in Data Engineering & Artificial Intelligence at ESILV, France. I have professional experience as a Full-stack Developer and Backend Intern, and I'm now deepening my skills in Data Engineering, data pipelines and Machine Learning.
+I hold a Bachelor's degree in Information and Communication Technology from USTH (Hanoi) and I'm now pursuing an Master degree in Data Engineering & Artificial Intelligence at ESILV, France. I have professional experience as a Full-stack Developer and Backend Intern, and I'm now deepening my skills in Data Engineering, data pipelines and Machine Learning.
  Built REST APIs with FastAPI and Django REST Framework, and front ends with React and Redux Toolkit.
  Containerized services with Docker for consistent development and deployment.
  Interested in designing backend systems and turning raw data into useful insights.
