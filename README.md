@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:nguyendinhchi246@gmail.com"><img src="https://img.shields.io/badge/Email-nguyendinhchi246%40gmail.com-04050a?style=flat-square&logo=gmail&logoColor=7dd3fc" alt="nguyendinhchi246@gmail.com"></a>
+  <a href="mailto:nguyendinhchi246@gmail.com"><img src="https://img.shields.io/badge/Email-Connect-04050a?style=flat-square&logo=gmail&logoColor=7dd3fc" alt="Email"></a>
   <a href="https://www.linkedin.com/in/dinh-chi-nguyen-1a6300342/"><img src="https://img.shields.io/badge/LinkedIn-Connect-04050a?style=flat-square&logo=linkedin&logoColor=7dd3fc" alt="LinkedIn"></a>
 </p>
 
