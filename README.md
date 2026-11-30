@@ -7,9 +7,29 @@
   <a href="https://www.linkedin.com/in/dinh-chi-nguyen-1a6300342/"><img src="https://img.shields.io/badge/LinkedIn-Connect-182B49?style=flat-square&logo=linkedin&logoColor=72DDF7" alt="LinkedIn"></a>
 </p>
 
-> **Mission brief.** ICT graduate from USTH (Hanoi), now pursuing an MSc in Data Engineering & Artificial Intelligence at ESILV, France. After 1.5 years building backend and full-stack products in Hanoi software teams, I'm now moving into data pipelines, data warehousing and Machine Learning.
->
-> **Current objective.** Looking for a Data Engineering / AI internship or alternance from April 2027.
+<p align="center">
+<img
+src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3500&pause=1300&color=72DDF7&center=true&vCenter=true&width=680&lines=Exploring+the+universe+of+Data+%26+AI;Building+APIs+and+data+pipelines;Full-stack+developer+with+a+data+mindset;Open+to+internship+%2F+alternance+from+April+2027"
+alt="Typing animation"
+/>
+</p>
+<p align="center">
+<a href="https://www.linkedin.com/in/dinh-chi-nguyen-1a6300342/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-182B49?style=flat-square&logo=linkedin&logoColor=72DDF7" alt="LinkedIn" />
+</a>
+ 
+<a href="mailto:nguyendinhchi064@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-182B49?style=flat-square&logo=gmail&logoColor=72DDF7" alt="Email" />
+</a>
+ 
+<img src="https://img.shields.io/badge/Open_to-Internship_%2F_Alternance_·_Apr_2027-182B49?style=flat-square&labelColor=0B1020&color=182B49" alt="Open to internship / alternance from April 2027" />
+</p>
+✦ About Me
+I hold a Bachelor's degree in Information and Communication Technology from USTH (Hanoi) and I'm now pursuing an MSc in Data Engineering & Artificial Intelligence at ESILV, France. I have professional experience as a Full-stack Developer and Backend Intern, and I'm now deepening my skills in Data Engineering, data pipelines and Machine Learning.
+ Built REST APIs with FastAPI and Django REST Framework, and front ends with React and Redux Toolkit.
+ Containerized services with Docker for consistent development and deployment.
+ Interested in designing backend systems and turning raw data into useful insights.
+ Looking for a Data Engineering / AI internship or alternance from April 2027.
 
 #### Mission log
 
