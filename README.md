@@ -1,32 +1,48 @@
 <p align="center">
-  <img src="./assets/singularity-hero.svg" alt="Dinh Chi Nguyen: Data Engineering &amp; AI, Backend Developer. Master student at ESILV, Paris. Animated black hole banner." width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
+  <img alt="Dinh Chi NGUYEN: Data Engineering &amp; AI student, Backend developer. Cinematic title card: a black hole whose accretion disk is drawn from my GitHub contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
+</picture>
 </p>
 
 <p align="center">
-<img
-src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3500&pause=1300&color=72DDF7&center=true&vCenter=true&width=680&lines=Exploring+the+universe+of+Data+%26+AI;Building+APIs+and+data+pipelines;Full-stack+developer+with+a+data+mindset;Open+to+internship+%2F+alternance+from+April+2027"
-alt="Typing animation"
-/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3500&pause=1300&color=7DD3FC&center=true&vCenter=true&width=680&lines=Exploring+the+universe+of+Data+%26+AI;Building+APIs+and+data+pipelines;Full-stack+developer+with+a+data+mindset" alt="Typing animation: Exploring the universe of Data &amp; AI. Building APIs and data pipelines. Full-stack developer with a data mindset.">
 </p>
+
 <p align="center">
-<a href="https://www.linkedin.com/in/dinh-chi-nguyen-1a6300342/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-182B49?style=flat-square&logo=linkedin&logoColor=72DDF7" alt="LinkedIn" />
-</a>
- 
-<a href="mailto:nguyendinhchi064@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-182B49?style=flat-square&logo=gmail&logoColor=72DDF7" alt="Email" />
-</a>
- 
-<img src="https://img.shields.io/badge/Open_to-Internship_%2F_Alternance_·_Apr_2027-182B49?style=flat-square&labelColor=0B1020&color=182B49" alt="Open to internship / alternance from April 2027" />
+  <a href="mailto:nguyendinhchi246@gmail.com"><img src="https://img.shields.io/badge/Email-nguyendinhchi246%40gmail.com-04050a?style=flat-square&logo=gmail&logoColor=7dd3fc" alt="nguyendinhchi246@gmail.com"></a>
+  <a href="https://www.linkedin.com/in/dinh-chi-nguyen-1a6300342/"><img src="https://img.shields.io/badge/LinkedIn-Connect-04050a?style=flat-square&logo=linkedin&logoColor=7dd3fc" alt="LinkedIn"></a>
 </p>
 
-## ✦ About Me
+> **Mission brief.** ICT graduate from USTH (Hanoi), now pursuing an MSc in Data Engineering & Artificial Intelligence at ESILV, France. After 1.5 years building backend and full-stack products in Hanoi software teams, I'm moving into data pipelines, data warehousing and Machine Learning.
+>
+> **Current objective.** Looking for a Data Engineering / AI internship or alternance from April 2027.
 
-I hold a Bachelor's degree in Information and Communication Technology from USTH (Hanoi) and I'm now pursuing an Master degree in Data Engineering & Artificial Intelligence at ESILV, France. I have professional experience as a Full-stack Developer and Backend Intern, and I'm now deepening my skills in Data Engineering, data pipelines and Machine Learning.
- Built REST APIs with FastAPI and Django REST Framework, and front ends with React and Redux Toolkit.
- Containerized services with Docker for consistent development and deployment.
- Interested in designing backend systems and turning raw data into useful insights.
- Looking for a Data Engineering / AI internship or alternance from April 2027.
+#### Telemetry
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
+  <img alt="Mission telemetry: years on GitHub, contributions in the last 12 months, active days, longest streak, stars, followers and language mix, redrawn daily from my GitHub data." src="./assets/singularity-telemetry-light.svg" width="100%">
+</picture>
+</p>
+
+<p align="center">
+  <img src="./space-shooter.gif" alt="Spaceship shooting down my GitHub contribution graph" width="100%">
+</p>
+
+<details>
+<summary><sub>Reading the instruments</sub></summary>
+
+- **Accretion disk:** one particle per day of the last year; brighter and closer to the hole means a busier day. Inner rings orbit faster, as they would around a real black hole.
+- **Orbit:** contributions per month, plotted as a closed trajectory; the beacon marks the busiest month.
+- **Spectral composition:** language share by bytes across public repositories.
+- **Space shooter:** the same contribution graph, turned into enemy ships.
+- **Light theme:** rendered as a photographic negative, the way astronomical survey plates were printed.
+
+<sub>Artwork: animated SVG from <a href="https://github.com/Dr-At0mic/README-Templates">README Templates</a> (template: Singularity), redrawn daily by a GitHub Action. Motion stops if your system asks for reduced motion.</sub>
+
+</details>
 
 #### Mission log
 
@@ -54,26 +70,9 @@ I hold a Bachelor's degree in Information and Communication Technology from USTH
   <img src="https://skillicons.dev/icons?i=python,java,js,fastapi,django,react,redux,postgres,mongodb,redis,pytorch,sklearn,docker,git,linux&perline=15&theme=dark" alt="Python, Java, JavaScript, FastAPI, Django, React, Redux, PostgreSQL, MongoDB, Redis, PyTorch, scikit-learn, Docker, Git and Linux">
 </p>
 
-#### Telemetry
-
 <p align="center">
-  <img src="./profile/stats.svg" height="165" alt="GitHub statistics">
-  <img src="./profile/top-langs.svg" height="165" alt="Most used languages">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-end-dark.svg">
+  <img alt="End of transmission. See you on the other side." src="./assets/singularity-end-light.svg" width="100%">
+</picture>
 </p>
-
-<p align="center">
-  <img src="./space-shooter.gif" alt="Spaceship shooting down my GitHub contribution graph" width="100%">
-</p>
-
-<details>
-<summary><sub>Reading the instruments</sub></summary>
-
-- **Black hole:** the accretion disk rotates slowly, with inner rings orbiting faster, as they would around a real black hole.
-- **Space shooter:** my contribution graph from the past year, turned into enemy ships. Busier days mean tougher enemies. Updated daily.
-- **Telemetry cards:** generated daily from public repositories by a GitHub Action.
-
-<sub>Motion stops if your system asks for reduced motion.</sub>
-
-</details>
-
-<p align="center"><sub>End of transmission. See you on the other side. 🚀</sub></p>
