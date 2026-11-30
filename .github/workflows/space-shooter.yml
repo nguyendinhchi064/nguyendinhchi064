@@ -21,4 +21,4 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           output-path: 'space-shooter.gif'
           strategy: 'random'   # column | row | random
-          fps: 30  
+          fps: 30              # lower = smaller file
