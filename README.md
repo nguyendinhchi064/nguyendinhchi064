@@ -26,8 +26,6 @@
   <img src="https://img.shields.io/badge/Open_to-Internship_%2F_Alternance_·_Apr_2027-182B49?style=flat-square&labelColor=0B1020&color=182B49" alt="Open to internship / alternance from April 2027" />
 </p>
 
----
-
 ## ✦ About Me
 
 I hold a Bachelor's degree in **Information and Communication Technology** from USTH (Hanoi) and I'm now pursuing an **MSc in Data Engineering &amp; Artificial Intelligence at ESILV, France**. I have professional experience as a **Full-stack Developer**, and I'm now deepening my skills in **Data Engineering, data pipelines and Machine Learning**.
