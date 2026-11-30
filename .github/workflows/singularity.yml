@@ -1,11 +1,8 @@
-# Redraws the Singularity hero, telemetry and end card from live GitHub data, once a day.
-# Needs the GH_STATS_TOKEN secret (classic personal access token with the read:user scope).
-
 name: Update Singularity Artwork
 
 on:
   schedule:
-    - cron: '30 1 * * *'   # every day at 01:30 UTC
+    - cron: '47 */6 * * *'   # every 6 hours, 30 min after the space shooter
   workflow_dispatch:
   push:
     paths:
