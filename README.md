@@ -3,11 +3,6 @@
 </p>
 
 <p align="center">
-  <a href="mailto:nguyendinhchi246@gmail.com"><img src="https://img.shields.io/badge/Email-nguyendinhchi246%40gmail.com-182B49?style=flat-square&logo=gmail&logoColor=72DDF7" alt="nguyendinhchi246@gmail.com"></a>
-  <a href="https://www.linkedin.com/in/dinh-chi-nguyen-1a6300342/"><img src="https://img.shields.io/badge/LinkedIn-Connect-182B49?style=flat-square&logo=linkedin&logoColor=72DDF7" alt="LinkedIn"></a>
-</p>
-
-<p align="center">
 <img
 src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3500&pause=1300&color=72DDF7&center=true&vCenter=true&width=680&lines=Exploring+the+universe+of+Data+%26+AI;Building+APIs+and+data+pipelines;Full-stack+developer+with+a+data+mindset;Open+to+internship+%2F+alternance+from+April+2027"
 alt="Typing animation"
