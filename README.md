@@ -1,29 +1,38 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
-  <img alt="Dinh Chi NGUYEN: Data Engineering &amp; AI student, Backend developer. Cinematic title card: a black hole whose accretion disk is drawn from my GitHub contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
+  <img alt="Dinh Chi NGUYEN: Data Engineering &amp; AI student, Full-stack developer. Cinematic title card: a black hole whose accretion disk is drawn from my GitHub contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
 </picture>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&duration=3500&pause=1300&color=7DD3FC&center=true&vCenter=true&width=760&height=50&lines=Exploring+the+universe+of+Data+%26+AI;Building+APIs+and+data+pipelines;Full-stack+developer+with+a+data+mindset" alt="Typing animation: Exploring the universe of Data &amp; AI. Building APIs and data pipelines. Full-stack developer with a data mindset.">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&duration=3500&pause=1300&color=7DD3FC&center=true&vCenter=true&width=760&height=50&lines=Exploring+the+universe+of+Data+%26+AI;Building+APIs+and+data+pipelines;Full-stack+developer+with+a+data+mindset">
+  <img alt="Typing animation: Exploring the universe of Data &amp; AI. Building APIs and data pipelines. Full-stack developer with a data mindset." src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&duration=3500&pause=1300&color=000000&center=true&vCenter=true&width=760&height=50&lines=Exploring+the+universe+of+Data+%26+AI;Building+APIs+and+data+pipelines;Full-stack+developer+with+a+data+mindset">
+</picture>
 </p>
 
 <p align="center">
-  <a href="mailto:nguyendinhchi246@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-04050a?style=for-the-badge&logo=gmail&logoColor=7dd3fc" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/dinh-chi-nguyen-1a6300342/"><img src="https://img.shields.io/badge/LinkedIn-Connect-04050a?style=for-the-badge&logo=linkedin&logoColor=7dd3fc" alt="LinkedIn"></a>
+  <a href="mailto:nguyendinhchi246@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/EMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=7dd3fc"><img alt="Email" src="https://img.shields.io/badge/EMAIL-ffffff?style=for-the-badge&logo=gmail&logoColor=000000"></picture></a>
+  <a href="https://www.linkedin.com/in/dinh-chi-nguyen-1a6300342/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=7dd3fc"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-ffffff?style=for-the-badge&logo=linkedin&logoColor=000000"></picture></a>
+  <a href="https://github.com/nguyendinhchi064/HaNoiCuisine"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/FEATURED_PROJECT-0d1117?style=for-the-badge&logo=github&logoColor=7dd3fc"><img alt="Featured project: Hanoi Cuisine" src="https://img.shields.io/badge/FEATURED_PROJECT-ffffff?style=for-the-badge&logo=github&logoColor=000000"></picture></a>
 </p>
 
-> **Mission brief.** ICT graduate from USTH (Hanoi), now pursuing an MSc in Data Engineering & Artificial Intelligence at ESILV, France. After 1.5 years building backend and full-stack products in Hanoi software teams, I'm moving into data pipelines, data warehousing and Machine Learning.
->
-> **Current objective.** Looking for a Data Engineering / AI internship or alternance from April 2027.
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sections/s01-dark.svg"><img alt="01 — whoami" src="./assets/sections/s01-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sections/whoami-dark.svg"><img alt="MSc student in Data Engineering &amp; AI at ESILV, Paris. ICT graduate from USTH, Hanoi, with 1.5 years shipping backend and full-stack products. Open to a Data Engineering / AI internship or alternance from April 2027." src="./assets/sections/whoami-light.svg" width="100%"></picture>
 
-### Telemetry
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sections/s02-dark.svg"><img alt="02 — mission log" src="./assets/sections/s02-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sections/experience-dark.svg"><img alt="Experience: Full-stack Developer at BlueOC, Oct 2025 – Mar 2026. Backend Intern at SETA International, May – Oct 2025. Backend Intern at MCI Technology Solutions, Nov 2024 – Apr 2025." src="./assets/sections/experience-light.svg" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sections/s03-dark.svg"><img alt="03 — flight log" src="./assets/sections/s03-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sections/projects-dark.svg"><img alt="Projects: Hanoi Cuisine, Job Application Assistant, UrbanSound8K Classification, Pacman CSP Solver." src="./assets/sections/projects-light.svg" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sections/s04-dark.svg"><img alt="04 — telemetry" src="./assets/sections/s04-light.svg" width="100%"></picture>
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
-  <img alt="Mission telemetry: years on GitHub, contributions in the last 12 months, active days, longest streak, stars, followers and language mix, redrawn daily from my GitHub data." src="./assets/singularity-telemetry-light.svg" width="100%">
+  <img alt="Mission telemetry: years on GitHub, contributions in the last 12 months, active days, longest streak, stars, followers and language mix, redrawn from my GitHub data." src="./assets/singularity-telemetry-light.svg" width="100%">
 </picture>
 </p>
 
@@ -34,41 +43,17 @@
 <details>
 <summary><b>Reading the instruments</b></summary>
 
-- **Accretion disk:** one particle per day of the last year; brighter and closer to the hole means a busier day. Inner rings orbit faster, as they would around a real black hole.
+- **Accretion disk:** one particle per day of the last year; brighter and closer to the hole means a busier day.
 - **Orbit:** contributions per month, plotted as a closed trajectory; the beacon marks the busiest month.
 - **Spectral composition:** language share by bytes across public repositories.
 - **Space shooter:** the same contribution graph, turned into enemy ships.
-- **Light theme:** rendered as a photographic negative, the way astronomical survey plates were printed.
 
-<i>Artwork: animated SVG from <a href="https://github.com/Dr-At0mic/README-Templates">README Templates</a> (template: Singularity), redrawn daily by a GitHub Action. Motion stops if your system asks for reduced motion.</i>
+<i>Telemetry artwork: <a href="https://github.com/Dr-At0mic/README-Templates">README Templates</a> (template: Singularity), redrawn hourly by a GitHub Action. Motion stops if your system asks for reduced motion.</i>
 
 </details>
 
-### Mission log
-
-- `EXP-01` **Full-stack Developer** · BlueOC, Hanoi · *Oct 2025 – Mar 2026*  
-  React, Redux Toolkit and REST API integration, feature-flag rollout, unit testing with React Testing Library.
-- `EXP-02` **Backend Intern** · SETA International, Hanoi · *May 2025 – Oct 2025*  
-  REST endpoints with FastAPI and Pydantic, containerized services with Docker.
-- `EXP-03` **Backend Intern** · MCI Technology Solutions, Hanoi · *Nov 2024 – Apr 2025*  
-  API features with Django REST Framework, debugging and API performance work.
-
-### Flight log
-
-- `MSN-01` **[Hanoi Cuisine](https://github.com/nguyendinhchi064/HaNoiCuisine)** · Map of Hanoi food places with live weather, using OpenWeatherMap and Nominatim.  
-  *FastAPI · PostgreSQL · Redis · Docker*
-- `MSN-02` **Job Application Assistant** · Scrapes job listings from LinkedIn and Indeed and ranks them by profile compatibility.  
-  *FastAPI · Selenium · PostgreSQL · Docker*
-- `MSN-03` **UrbanSound8K Audio Classification** · Spectrogram-based deep learning for urban sound recognition.  
-  *Python · CNN · PyTorch*
-- `MSN-04` **Pacman CSP Solver** · Constraint satisfaction with backtracking, forward checking and AC-3.  
-  *Python · Algorithms*
-
-### Instruments
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,fastapi,django,react,redux,postgres,mongodb,redis,pytorch,sklearn,docker,git,linux&perline=15&theme=dark" alt="Python, Java, JavaScript, FastAPI, Django, React, Redux, PostgreSQL, MongoDB, Redis, PyTorch, scikit-learn, Docker, Git and Linux">
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sections/s05-dark.svg"><img alt="05 — instruments" src="./assets/sections/s05-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sections/stack-dark.svg"><img alt="Stack: Python, Java, JavaScript, SQL; FastAPI, Django REST Framework, Node.js; React, Redux Toolkit, Axios; PostgreSQL, MySQL, MongoDB, Redis, PyTorch, scikit-learn; Docker, Git, Linux, Selenium." src="./assets/sections/stack-light.svg" width="100%"></picture>
 
 <p align="center">
 <picture>
