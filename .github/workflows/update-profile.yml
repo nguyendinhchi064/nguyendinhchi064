@@ -1,0 +1,76 @@
+# Redraws everything on the profile in ONE job: the space shooter GIF and the Singularity
+# hero / telemetry / end card. Replaces space-shooter.yml and singularity.yml.
+#
+# Runs every hour. GitHub sometimes delays or drops scheduled runs, so an hourly schedule keeps the
+# profile at most an hour or two behind. To keep the history clean, each run amends the previous
+# "Update profile artwork" commit instead of adding a new one.
+#
+# Secrets: GH_STATS_TOKEN (classic personal access token with read:user).
+
+name: Update Profile
+
+on:
+  schedule:
+    - cron: '23 * * * *'   # every hour at :23
+  workflow_dispatch:       # "Run workflow" button in the Actions tab
+  push:
+    paths:
+      - 'scripts/singularity/**'
+      - '.github/workflows/update-profile.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2   # the previous commit is needed to amend it
+
+      # 1. Space shooter GIF (czl9707/gh-space-shooter, run as a CLI so we control the commit)
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Draw space shooter
+        run: |
+          pip install --quiet gh-space-shooter
+          gh-space-shooter "${{ github.repository_owner }}" --output space-shooter.gif --strategy random --fps 30
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # 2. Singularity hero, telemetry and end card
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Draw Singularity artwork
+        run: node scripts/singularity/generate.mjs
+        env:
+          GH_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
+          GH_LOGIN: ${{ github.repository_owner }}
+
+      # 3. One commit for everything
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add space-shooter.gif assets/singularity-*.svg
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          if [ "$(git log -1 --format=%s)" = "Update profile artwork" ] && \
+             [ "$(git log -1 --format=%an)" = "github-actions[bot]" ]; then
+            git commit --amend --no-edit --date=now
+            git push --force-with-lease
+          else
+            git commit -m "Update profile artwork"
+            git push
+          fi
