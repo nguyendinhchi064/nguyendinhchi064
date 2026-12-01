@@ -12,9 +12,9 @@ text{font-family:ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, 'Li
 @media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}}
 </style>
 <text class="r" style="animation-delay:0.00s" x="48" y="62" font-size="48" fill="#000000">01</text>
-<text class="r" style="animation-delay:0.12s" x="130" y="52" font-size="15" letter-spacing="5" fill="#000000">WHOAMI</text>
+<text class="r" style="animation-delay:0.12s" x="130" y="52" font-size="15" letter-spacing="5" fill="#000000">WHO-AM-I</text>
 <line class="rule" x1="251" y1="47" x2="825.6" y2="47" stroke="#B5B5B5" stroke-width="1.5"/>
 <circle class="trav" cx="251" cy="47" r="2.6" fill="#000000"/>
-<text class="r" style="animation-delay:0.30s" x="938" y="52" text-anchor="end" font-size="14" fill="#5A5A5A">~/01-whoami</text>
+<text class="r" style="animation-delay:0.30s" x="938" y="52" text-anchor="end" font-size="14" fill="#5A5A5A">~/01-who-am-i</text>
 <rect class="cur" x="943" y="40" width="9" height="15" fill="#000000"/>
 </svg>
