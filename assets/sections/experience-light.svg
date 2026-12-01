@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="318" viewBox="0 0 1000 318" fill="none" role="img" aria-label="Professional experience timeline">
+<style>
+text{font-family:ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+.r{opacity:0;animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.cur{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.vline{stroke-dasharray:212;stroke-dashoffset:212;animation:draw 1.4s cubic-bezier(.2,.7,.2,1) .1s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 2.4s ease-out 1.6s infinite;opacity:0}
+@keyframes ping{0%{transform:scale(1);opacity:.7}100%{transform:scale(3.2);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}}
+</style>
+<line class="vline" x1="258" y1="26" x2="258" y2="238" stroke="#B5B5B5" stroke-width="1.5"/>
+<circle class="ping" cx="258" cy="26" r="5" fill="#000000"/>
+<g class="r" style="animation-delay:0.25s"><text x="48" y="31" font-size="13" letter-spacing="1.5" fill="#5A5A5A">OCT 2025 — MAR 2026</text><circle cx="258" cy="26" r="5" fill="#000000" stroke="#000000" stroke-width="1.5"/><text x="288" y="32" font-size="18" fill="#000000">Full-stack Developer<tspan fill="#000000">  ·  BlueOC, Hanoi</tspan></text><text x="288" y="60" font-size="14" fill="#2B2B2B">React &amp; Redux Toolkit, REST API integration, feature-flag rollout, unit testing</text></g>
+<g class="r" style="animation-delay:0.47s"><text x="48" y="127" font-size="13" letter-spacing="1.5" fill="#5A5A5A">MAY 2025 — OCT 2025</text><circle cx="258" cy="122" r="5" fill="none" stroke="#000000" stroke-width="1.5"/><text x="288" y="128" font-size="18" fill="#000000">Backend Intern<tspan fill="#000000">  ·  SETA International, Hanoi</tspan></text><text x="288" y="156" font-size="14" fill="#2B2B2B">REST endpoints with FastAPI &amp; Pydantic, Docker-containerized services</text></g>
+<g class="r" style="animation-delay:0.69s"><text x="48" y="223" font-size="13" letter-spacing="1.5" fill="#5A5A5A">NOV 2024 — APR 2025</text><circle cx="258" cy="218" r="5" fill="none" stroke="#000000" stroke-width="1.5"/><text x="288" y="224" font-size="18" fill="#000000">Backend Intern<tspan fill="#000000">  ·  MCI Technology Solutions, Hanoi</tspan></text><text x="288" y="252" font-size="14" fill="#2B2B2B">API features with Django REST Framework, debugging and performance work</text></g>
+</svg>

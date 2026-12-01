@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="286" viewBox="0 0 1000 286" fill="none" role="img" aria-label="whoami: bio, focus, status, education">
+<style>
+text{font-family:ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+.r{opacity:0;animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.cur{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}}
+</style>
+<text class="r" style="animation-delay:0.10s" x="48" y="30" font-size="17" fill="#E3F4FF">MSc student in Data Engineering &amp; AI at ESILV, Paris.</text>
+<text class="r" style="animation-delay:0.22s" x="48" y="60" font-size="17" fill="#E3F4FF">ICT graduate from USTH, Hanoi · 1.5 years shipping backend and full-stack products.</text>
+<text class="r" style="animation-delay:0.34s" x="48" y="90" font-size="17" fill="#E3F4FF">now moving into data pipelines, data warehousing and machine learning.</text>
+<line class="r" style="animation-delay:0.46s" x1="48" y1="124" x2="952" y2="124" stroke="#23476F" stroke-width="1.5"/>
+<g class="r" style="animation-delay:0.58s"><text x="48" y="158" font-size="12.5" letter-spacing="3" fill="#5E7FA6">FOCUS</text><text x="208" y="158" font-size="16" fill="#E3F4FF">Data Engineering · Backend APIs · Machine Learning</text></g>
+<g class="r" style="animation-delay:0.70s"><text x="48" y="192" font-size="12.5" letter-spacing="3" fill="#5E7FA6">STATUS</text><text x="208" y="192" font-size="16" fill="#7DD3FC">open to a Data Engineering / AI internship or alternance · Apr 2027</text></g>
+<g class="r" style="animation-delay:0.82s"><text x="48" y="226" font-size="12.5" letter-spacing="3" fill="#5E7FA6">EDUCATION</text><text x="208" y="226" font-size="16" fill="#E3F4FF">MSc Data Engineering &amp; AI, ESILV · BSc ICT, USTH</text></g>
+<g class="r" style="animation-delay:0.94s"><text x="48" y="260" font-size="12.5" letter-spacing="3" fill="#5E7FA6">BASED</text><text x="208" y="260" font-size="16" fill="#E3F4FF">Paris, France</text></g>
+</svg>

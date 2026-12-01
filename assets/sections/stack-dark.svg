@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="196" viewBox="0 0 1000 196" fill="none" role="img" aria-label="Technical stack">
+<style>
+text{font-family:ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+.r{opacity:0;animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.cur{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}}
+</style>
+<g class="r" style="animation-delay:0.10s"><text x="48" y="28" font-size="12.5" letter-spacing="3" fill="#5E7FA6">LANGUAGES</text><text x="248" y="28" font-size="16" fill="#E3F4FF">Python <tspan fill="#7DD3FC">·</tspan> Java <tspan fill="#7DD3FC">·</tspan> JavaScript <tspan fill="#7DD3FC">·</tspan> SQL</text></g>
+<g class="r" style="animation-delay:0.22s"><text x="48" y="64" font-size="12.5" letter-spacing="3" fill="#5E7FA6">BACKEND</text><text x="248" y="64" font-size="16" fill="#E3F4FF">FastAPI <tspan fill="#7DD3FC">·</tspan> Django REST Framework <tspan fill="#7DD3FC">·</tspan> Node.js</text></g>
+<g class="r" style="animation-delay:0.34s"><text x="48" y="100" font-size="12.5" letter-spacing="3" fill="#5E7FA6">FRONT END</text><text x="248" y="100" font-size="16" fill="#E3F4FF">React <tspan fill="#7DD3FC">·</tspan> Redux Toolkit <tspan fill="#7DD3FC">·</tspan> Axios</text></g>
+<g class="r" style="animation-delay:0.46s"><text x="48" y="136" font-size="12.5" letter-spacing="3" fill="#5E7FA6">DATA &amp; ML</text><text x="248" y="136" font-size="16" fill="#E3F4FF">PostgreSQL <tspan fill="#7DD3FC">·</tspan> MySQL <tspan fill="#7DD3FC">·</tspan> MongoDB <tspan fill="#7DD3FC">·</tspan> Redis <tspan fill="#7DD3FC">·</tspan> PyTorch <tspan fill="#7DD3FC">·</tspan> scikit-learn</text></g>
+<g class="r" style="animation-delay:0.58s"><text x="48" y="172" font-size="12.5" letter-spacing="3" fill="#5E7FA6">DEVOPS &amp; TOOLS</text><text x="248" y="172" font-size="16" fill="#E3F4FF">Docker <tspan fill="#7DD3FC">·</tspan> Git <tspan fill="#7DD3FC">·</tspan> Linux <tspan fill="#7DD3FC">·</tspan> Selenium</text></g>
+</svg>

@@ -23,7 +23,7 @@ Object.assign(THEMES.dark, {
 // ---- Edit these to change the text in the artwork ---------------------------------------
 const CONFIG = {
   name: 'Dinh Chi NGUYEN',
-  headline: 'Data Engineering & AI student · Backend developer',
+  headline: 'Data Engineering & AI student · Full-stack developer',
   missionName: 'ESILV',
   signoff: 'See you on the other side',
   // Languages to leave out of "Spectral composition", e.g. ['Jupyter Notebook'].
@@ -32,6 +32,16 @@ const CONFIG = {
 // -------------------------------------------------------------------------------------------
 
 const OUT = 'assets';
+
+// Make the hero subtitle (the line under the name) bigger and brighter than the template's
+// thin 16px grey, so it reads clearly next to the large name.
+const SUBTITLE_COLOR = { dark: '#9fdcff', light: '#111111' };
+function boostHeroSubtitle(svg, theme) {
+  return svg.replace(
+    /<text class="sub" ([^>]*?)y="486"([^>]*?)font-weight="300" font-size="16" letter-spacing="2" fill="[^"]*"/,
+    `<text class="sub" $1y="494"$2font-weight="400" font-size="22" letter-spacing="2.4" fill="${SUBTITLE_COLOR[theme]}"`
+  );
+}
 
 // The template only labels a language when its slice of the bar is wider than 74px, so with one
 // dominant language (e.g. Jupyter Notebook ~75%) the rest go unnamed. Replace those labels with a
@@ -160,7 +170,7 @@ const opts = { missionName: CONFIG.missionName, signoff: CONFIG.signoff };
 
 await mkdir(OUT, { recursive: true });
 for (const theme of ['dark', 'light']) {
-  await writeFile(`${OUT}/singularity-hero-${theme}.svg`, heroSvg(profile, theme, opts));
+  await writeFile(`${OUT}/singularity-hero-${theme}.svg`, boostHeroSubtitle(heroSvg(profile, theme, opts), theme));
   await writeFile(
     `${OUT}/singularity-telemetry-${theme}.svg`,
     addLanguageLegend(telemetrySvg(profile, theme, opts), profile.languages, theme)
