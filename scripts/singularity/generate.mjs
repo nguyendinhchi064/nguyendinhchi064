@@ -23,7 +23,7 @@ Object.assign(THEMES.dark, {
 // ---- Edit these to change the text in the artwork ---------------------------------------
 const CONFIG = {
   name: 'Dinh Chi NGUYEN',
-  headline: 'Data Engineering & AI student · Full-stack developer',
+  headline: 'Data & AI engineering student · Full-stack developer',
   missionName: 'ESILV',
   signoff: 'See you on the other side',
   // Languages to leave out of "Spectral composition", e.g. ['Jupyter Notebook'].
@@ -43,6 +43,20 @@ function boostHeroSubtitle(svg, theme) {
   );
 }
 
+// The telemetry card is drawn 1200px wide and GitHub shrinks it to ~70%, so the template's 10-12px
+// labels end up ~7px on screen. Scale the small text up (labels 10-12 -> 12.5-15, values 38 -> 44).
+function boostTelemetryText(svg) {
+  return svg
+    .replace(/font-size="12" letter-spacing="3"/g, 'font-size="15" letter-spacing="3"') // MISSION TELEMETRY
+    .replace(/font-size="12" letter-spacing="2"/g, 'font-size="15" letter-spacing="2"') // ESILV · @LOGIN
+    .replace(/font-size="11" letter-spacing="2"/g, 'font-size="14" letter-spacing="1.6"') // readout labels, SPECTRAL COMPOSITION
+    .replace(/y="(178|290)"( font-family="[^"]*") font-size="10" letter-spacing="1.5"/g,
+      (m, y, f) => `y="${Number(y) + 3}"${f} font-size="12.5" letter-spacing="0.8"`) // units under the values
+    .replace(/font-weight="300" font-size="38"/g, 'font-weight="300" font-size="44"') // big values
+    .replace(/font-size="10" letter-spacing="1" /g, 'font-size="13" letter-spacing="1" ') // month names
+    .replace(/font-size="10" letter-spacing="2" /g, 'font-size="12.5" letter-spacing="1.5" '); // orbit caption
+}
+
 // The template only labels a language when its slice of the bar is wider than 74px, so with one
 // dominant language (e.g. Jupyter Notebook ~75%) the rest go unnamed. Replace those labels with a
 // legend under the bar that names every slice: 3 columns x 2 rows, same shades as the bar.
@@ -56,11 +70,11 @@ function addLanguageLegend(svg, languages, theme) {
   const items = langs
     .map((l, i) => {
       const x = 470 + (i % 3) * 224;
-      const y = 386 + Math.floor(i / 3) * 20;
+      const y = 391 + Math.floor(i / 3) * 22;
       const pct = l.share < 0.01 ? '<1' : Math.round(l.share * 100);
       return (
-        `<rect x="${x}" y="${y - 8}" width="8" height="8" fill="${c.hud}" fill-opacity="${shades[i]}"/>` +
-        `<text x="${x + 14}" y="${y}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1" fill="${c.muted}">${esc(l.name.toUpperCase())} ${pct}%</text>`
+        `<rect x="${x}" y="${y - 10}" width="10" height="10" fill="${c.hud}" fill-opacity="${shades[i]}"/>` +
+        `<text x="${x + 16}" y="${y}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="1" fill="${c.muted}">${esc(l.name.toUpperCase())} ${pct}%</text>`
       );
     })
     .join('');
@@ -173,7 +187,7 @@ for (const theme of ['dark', 'light']) {
   await writeFile(`${OUT}/singularity-hero-${theme}.svg`, boostHeroSubtitle(heroSvg(profile, theme, opts), theme));
   await writeFile(
     `${OUT}/singularity-telemetry-${theme}.svg`,
-    addLanguageLegend(telemetrySvg(profile, theme, opts), profile.languages, theme)
+    addLanguageLegend(boostTelemetryText(telemetrySvg(profile, theme, opts)), profile.languages, theme)
   );
   await writeFile(`${OUT}/singularity-end-${theme}.svg`, transmissionEndSvg(profile, theme, opts));
 }
