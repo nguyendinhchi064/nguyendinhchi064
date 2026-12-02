@@ -76,7 +76,7 @@ const CONTENT = {
 };
 
 const SECTIONS = [
-  ['s01', '01', 'WHOAMI', '~/01-whoami'],
+  ['s01', '01', 'WHO AM I', '~/01-who-am-i'],
   ['s02', '02', 'MISSION LOG', '~/02-experience'],
   ['s03', '03', 'FLIGHT LOG', '~/03-projects'],
   ['s04', '04', 'TELEMETRY', '~/04-telemetry'],
