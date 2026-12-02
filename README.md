@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:nguyendinhchi246@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/EMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=7dd3fc"><img alt="Email" src="https://img.shields.io/badge/EMAIL-ffffff?style=for-the-badge&logo=gmail&logoColor=000000"></picture></a>
+  <a href="mailto:Dinh%20Chi%20NGUYEN%20%3Cnguyendinhchi246@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/EMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=7dd3fc"><img alt="Email" src="https://img.shields.io/badge/EMAIL-ffffff?style=for-the-badge&logo=gmail&logoColor=000000"></picture></a>
   <a href="https://www.linkedin.com/in/dinh-chi-nguyen-1a6300342/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=7dd3fc"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-ffffff?style=for-the-badge&logo=linkedin&logoColor=000000"></picture></a>
   <a href="https://github.com/nguyendinhchi064/HaNoiCuisine"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/FEATURED_PROJECT-0d1117?style=for-the-badge&logo=github&logoColor=7dd3fc"><img alt="Featured project: Hanoi Cuisine" src="https://img.shields.io/badge/FEATURED_PROJECT-ffffff?style=for-the-badge&logo=github&logoColor=000000"></picture></a>
 </p>
