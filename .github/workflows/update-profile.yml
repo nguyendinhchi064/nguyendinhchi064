@@ -2,7 +2,7 @@ name: Update Profile
 
 on:
   schedule:
-    - cron: '23 * * * *'   # every hour at :23
+    - cron: '17 * * * *'   # every hour at :17
   workflow_dispatch:       # "Run workflow" button in the Actions tab
   push:
     paths:
@@ -21,12 +21,12 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 2   # the previous commit is needed to amend it
 
       # 1. Space shooter GIF (czl9707/gh-space-shooter, run as a CLI so we control the commit)
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
 
@@ -38,9 +38,9 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       # 2. Singularity hero, telemetry and end card
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Draw Singularity artwork
         run: node scripts/singularity/generate.mjs
