@@ -19,7 +19,7 @@
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sections/s01-dark.svg"><img alt="01 — whoami" src="./assets/sections/s01-light.svg" width="100%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sections/whoami-dark.svg"><img alt="Engineering student at ESILV, Paris (Diplôme d'Ingénieur, Data &amp; AI major). ICT graduate from USTH, Hanoi, with 1.5 years shipping backend and full-stack products. Open to a Data Engineering / AI internship or alternance from April 2027." src="./assets/sections/whoami-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sections/whoami-dark.svg"><img alt="Engineering student at ESILV, Paris (Diplôme d'Ingénieur, Data &amp; AI major). ICT graduate from USTH, Hanoi, with 1 years shipping backend and full-stack products. Open to a Data Engineering / AI internship or alternance from April 2027." src="./assets/sections/whoami-light.svg" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sections/s02-dark.svg"><img alt="02 — mission log" src="./assets/sections/s02-light.svg" width="100%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sections/experience-dark.svg"><img alt="Experience: Full-stack Developer at BlueOC, Oct 2025 – Mar 2026. Backend Intern at SETA International, May – Oct 2025. Backend Intern at MCI Technology Solutions, Nov 2024 – Apr 2025." src="./assets/sections/experience-light.svg" width="100%"></picture>
