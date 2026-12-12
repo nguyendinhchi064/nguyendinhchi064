@@ -61,3 +61,5 @@
   <img alt="End of transmission. See you on the other side." src="./assets/singularity-end-light.svg" width="100%">
 </picture>
 </p>
+
+## Please leave me a star if you like my repo **
